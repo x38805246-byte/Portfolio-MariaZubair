@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+/* Header */
+header {
+  background: #0a2a66;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+header h1 {
+  font-size: 32px;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  max-width: 1100px;
+  margin: 20px auto;
+  background: white;
+}
+
+/* Left Side */
+aside {
+  width: 30%;
+  background: #eef2f7;
+  padding: 20px;
+}
+
+aside h2 {
+  margin-top: 20px;
+  color: #0a2a66;
+}
+
+aside ul {
+  list-style: none;
+}
+
+aside ul li {
+  margin: 8px 0;
+}
+
+/* Right Side */
+main {
+  width: 70%;
+  padding: 25px;
+}
+
+main h2 {
+  color: #0a2a66;
+  margin-bottom: 10px;
+}
+
+section {
+  margin-bottom: 25px;
+}
+
+/* Button */
+button {
+  padding: 10px 20px;
+  background: #0a2a66;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #06307a;
+}
+
+/* Projects */
+.hidden {
+  display: none;
+}
+
+.project-card {
+  background: #f0f4ff;
+  padding: 15px;
+  margin-top: 15px;
+  border-left: 5px solid #0a2a66;
+}
+
+.project-card a {
+  text-decoration: none;
+  color: #0a2a66;
+  font-weight: bold;
+}
